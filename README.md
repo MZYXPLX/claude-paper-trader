@@ -1,5 +1,7 @@
 # Claude Paper Trader
 
+[![Tests](https://github.com/MZYXPLX/claude-paper-trader/actions/workflows/tests.yml/badge.svg)](https://github.com/MZYXPLX/claude-paper-trader/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A small, automated paper-trading experiment that answers one question: **does Claude make better trading decisions than simple baselines when it manages pretend money on real, live market prices?**
 
 Every portfolio starts with $10,000 of pretend money. Nothing here can place a real trade: there is no live-trading code path.
@@ -176,3 +178,7 @@ Defaults chosen during the build, where the brief left room or where current doc
 ## 10. Disclaimer
 
 Simulated trading with pretend money. Not financial advice. Past or simulated performance says nothing reliable about future results.
+
+## Licence
+
+[MIT](LICENSE).
